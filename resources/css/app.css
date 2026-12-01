@@ -1,0 +1,321 @@
+@import "tailwindcss";
+/* ====== Design System: Portal Sekolah ====== */
+/* Color palette inspired by SISKA's blue + cream theme */
+
+:root {
+    /* Primary: Deep Academic Navy */
+    --color-primary-50: #eef2f7;
+    --color-primary-100: #d4dde8;
+    --color-primary-200: #a9bbd1;
+    --color-primary-300: #7e99ba;
+    --color-primary-400: #5377a3;
+    --color-primary-500: #1e3a5f;
+    --color-primary-600: #1d4ed8;
+    --color-primary-700: #163c65;
+    --color-primary-800: #142847;
+    --color-primary-900: #0a192f;
+
+    /* Accent: Warm Gold */
+    --color-accent-50: #fff9eb;
+    --color-accent-100: #fef0c7;
+    --color-accent-200: #fde18a;
+    --color-accent-300: #fcd34d;
+    --color-accent-400: #fbbf24;
+    --color-accent-500: #f59e0b;
+    --color-accent-600: #b45309;
+
+    /* 60-30-10 Surface & Structural Colors (High Contrast WCAG AAA) */
+    --color-surface: #f5f2eb;
+    --color-surface-card: #ffffff;
+    --color-surface-sidebar: #142847;
+    --color-surface-sidebar-hover: #1e3a5f;
+    --color-surface-topbar: linear-gradient(135deg, #1e3a5f 0%, #2b547e 100%);
+    --color-brand-accent: #1d4ed8;
+
+    /* Text (Darkened muted text for senior readability) */
+    --color-text-primary: #0f172a;
+    --color-text-secondary: #334155;
+    --color-text-muted: #475569;
+    --color-text-on-primary: #ffffff;
+    --color-text-on-accent: #0f172a;
+
+    /* Sidebar */
+    --sidebar-width: 260px;
+
+    /* Font */
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Base styles */
+body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Smooth transitions */
+* {
+    transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes pulse-soft {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.animate-slide-in-left {
+    animation: slideInLeft 0.4s ease-out forwards;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-soft {
+    animation: pulse-soft 2s ease-in-out infinite;
+}
+
+/* Stagger animation delays */
+.delay-100 {
+    animation-delay: 100ms;
+}
+
+.delay-200 {
+    animation-delay: 200ms;
+}
+
+.delay-300 {
+    animation-delay: 300ms;
+}
+
+.delay-400 {
+    animation-delay: 400ms;
+}
+
+.delay-500 {
+    animation-delay: 500ms;
+}
+/* ==========================================================================
+   Banner Sambutan: 100% Statis & Kebas dari Segala Mode (Terang / Gelap)
+   Warna latar, gambar, font judul, font deskripsi, dan badge tidak berubah sama sekali
+   ========================================================================== */
+#welcome-banner-static,
+.welcome-banner-static,
+div[style*="Sambutan-SISKA.png"] {
+    background-image: url(/images/Sambutan-SISKA.png) !important;
+    background-size: cover !important;
+    background-position: center left !important;
+    background-repeat: no-repeat !important;
+    border: none !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+}
+/* Penguncian Mutlak: Font Judul & Deskripsi Banner Sambutan SELALU Hitam / Gelap Asli */
+.banner-heading-black,
+#welcome-banner-static h1,
+.welcome-banner-static h1 {
+    color: #1a202c !important;
+}
+.banner-text-dark,
+#welcome-banner-static p,
+.welcome-banner-static p {
+    color: #4a5568 !important;
+}
+#welcome-banner-static span,
+.welcome-banner-static span,
+div[style*="Sambutan-SISKA.png"] span {
+    color: #ffffff;
+}
+
+/* Mode Terang (Light Mode) Hover */
+tr:hover,
+tr:hover td {
+    background-color: #f8fafc !important;
+    color: #0f172a !important;
+}
+
+/* ==========================================================================
+   Badge & Tombol Aksi Tabel (Terkunci, Reset, Hapus)
+   Kontras tinggi dan selalu terbaca jelas di Dark Mode & Light Mode
+   ========================================================================== */
+.action-badge-locked {
+    background-color: #f1f5f9 !important;
+    border: 1px solid #cbd5e1 !important;
+    color: #475569 !important;
+}
+
+tr:hover .action-badge-locked {
+    background-color: #e2e8f0 !important;
+    border-color: #94a3b8 !important;
+    color: #1e293b !important;
+}
+
+tr:hover .action-badge-locked * {
+    color: #1e293b !important;
+}
+
+.action-btn-reset {
+    background-color: #fffbeb !important;
+    border: 1px solid #fde68a !important;
+    color: #b45309 !important;
+}
+
+tr:hover .action-btn-reset {
+    background-color: #fef3c7 !important;
+    border-color: #f59e0b !important;
+    color: #92400e !important;
+}
+
+tr:hover .action-btn-reset * {
+    color: #92400e !important;
+}
+
+.action-btn-delete {
+    background-color: #fff1f2 !important;
+    border: 1px solid #fecdd3 !important;
+    color: #e11d48 !important;
+}
+
+tr:hover .action-btn-delete {
+    background-color: #ffe4e6 !important;
+    border-color: #f43f5e !important;
+    color: #be123c !important;
+}
+
+tr:hover .action-btn-delete * {
+    color: #be123c !important;
+}
+
+/* ==========================================================================
+   Standar Aksesibilitas Global & Mode Ramah Guru Senior (html.senior-mode)
+   Berlaku seragam di seluruh halaman aplikasi (R-03, R-25, R-32, R-39)
+   ========================================================================== */
+a[href],
+button:not(:disabled),
+summary,
+select:not(:disabled),
+label[for],
+input[type="checkbox"]:not(:disabled),
+input[type="radio"]:not(:disabled),
+[role="button"]:not([aria-disabled="true"]),
+[role="tab"]:not([aria-disabled="true"]),
+[role="switch"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+}
+
+button:disabled,
+select:disabled,
+input:disabled,
+textarea:disabled,
+[aria-disabled="true"] {
+    cursor: not-allowed;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[role="button"]:focus-visible,
+[role="tab"]:focus-visible {
+    outline: 2px solid #2563eb !important;
+    outline-offset: 2px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Peningkatan Kontras Teks Sekunder & Garis Tabel di Seluruh Halaman (Mode Terang) */
+.text-gray-400,
+.text-slate-400 {
+    color: #475569 !important;
+}
+
+.text-gray-500,
+.text-slate-500 {
+    color: #334155 !important;
+}
+
+table th:not(.text-white):not([class*="text-white"]):not([class*="matrix-th-"]) {
+    border-bottom: 1.5px solid #cbd5e1 !important;
+    color: #0f172a !important;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #e2e8f0;
+}

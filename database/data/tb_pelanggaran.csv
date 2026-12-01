@@ -1,0 +1,51 @@
+kodepelanggaran;jenispelanggaran;namapelanggaran;skor;masa_berlaku;aspek
+DISP01;Kedisiplinan;Meninggalkan kelas tanpa izin saat KBM;5;semester;disiplin
+DISP02;Kedisiplinan;Keluar sekolah tanpa izin;10;semester;disiplin
+DISP03;Kedisiplinan;Membeli atau memesan makanan dari luar lingkungan sekolah;5;semester;disiplin
+DISP04;Kedisiplinan;Menyalahgunakan izin keluar ketika KBM namun tidak kembali;5;semester;disiplin
+DISP05;Kedisiplinan;Membuat keributan saat KBM/Upacara/Ibadah;3;semester;disiplin
+DISP06;Kedisiplinan;Mengendarai kendaraan dengan suara bising atau tidak sesuai aturan;5;semester;disiplin
+DISP07;Kedisiplinan;Membawa barang atau media yang tidak berhubungan dengan KBM dan menggunakannya saat pelajaran berlangsung;3;semester;disiplin
+DISP08;Kedisiplinan;Makan pada saat kegiatan pembelajaran berlangsung;3;semester;disiplin
+DISP09;Kedisiplinan;Tidak memakai atribut sekolah secara lengkap;3;semester;disiplin
+DISP10;Kedisiplinan;Memakai sepatu yang tidak sesuai standar sekolah;3;semester;disiplin
+DISP11;Kedisiplinan;Memakai kaus kaki yang tidak sesuai standar sekolah;3;semester;disiplin
+DISP12;Kedisiplinan;Tidak memakai seragam olahraga saat KBM PJOK;3;semester;disiplin
+DISP13;Kedisiplinan;Memakai seragam sekolah yang tidak sesuai standar sekolah;3;semester;disiplin
+DISP14;Kedisiplinan;Terlambat datang ke sekolah;6;semester;disiplin
+DISP15;Kedisiplinan;Terlambat masuk kelas setelah istirahat;3;semester;disiplin
+DISP16;Kedisiplinan;Tidak masuk tanpa keterangan (alpa) baik pada hari efektif, atau kegiatan yang ditetapkan sekolah;8;semester;disiplin
+DISP17;Kedisiplinan;Menggunakan alat elektronik tanpa seizin guru dan/atau menggunakannya tidak sesuai dengan kebutuhan pembelajaran;5;semester;disiplin
+BRSH01;Kebersihan;Berpenampilan tidak rapi atau tidak sesuai ketentuan sekolah (rambut, kuku, riasan, dll);5;semester;disiplin
+BRSH02;Kebersihan;Membawa atau memakai perhiasan atau aksesoris (gelang, kalung, anting, tindik, tato dll) tidak sesuai ketentuan aturan sekolah;5;semester;disiplin
+BRSH03;Kebersihan;Rambut diwarnai selain hitam;5;semester;disiplin
+BRSH04;Kebersihan;Mencoret-coret baju seragam atau baju olahraga;5;semester;disiplin
+TJWB01;Tanggung Jawab;Merusak, mengotori, atau mencoret-coret fasilitas sekolah, guru, karyawan atau sesama teman;15;semester;tanggung_jawab
+TJWB02;Tanggung Jawab;Tidak mengerjakan tugas atau PR dari guru;5;semester;tanggung_jawab
+TJWB03;Tanggung Jawab;Mengerjakan PR saat pelajaran berlangsung;5;semester;tanggung_jawab
+TJWB04;Tanggung Jawab;Tidak membawa perlengkapan belajar sesuai kebutuhan pembelajaran;3;semester;tanggung_jawab
+TJWB05;Tanggung Jawab;Tidak melakukan tugas piket kelas;3;semester;tanggung_jawab
+JJUR01;Kejujuran;Berbohong;10;semester;kejujuran
+DISP18;Kedisiplinan;Membawa senjata tajam atau senjata api ke lingkungan sekolah untuk hal yang negatif;30;1_tahun;disiplin
+DISP19;Kedisiplinan;Peserta didik memakai seragam sekolah dan atau ditemukan di tempat yang tidak pantas;30;1_tahun;disiplin
+DISP20;Kedisiplinan;Merekam atau mengunggah video yang tidak santun, memalukan, mengandung ejekan, pelecehan, atau mempermalukan pihak lain di lingkungan sekolah;40;1_tahun;disiplin
+KSHT01;Kesehatan;Membawa/menghisap rokok/vape dan zat adiktif sejenisnya di dalam atau di luar lingkungan sekolah;30;1_tahun;disiplin
+KSHT02;Kesehatan;Menyalahgunakan minuman beralkohol di dalam atau di luar lingkungan sekolah;30;1_tahun;disiplin
+KSHT03;Kesehatan;Membawa narkoba di dalam ataupun di luar lingkungan sekolah;100;1_tahun;disiplin
+SSTN01;Sopan Santun;Menampilkan konten vulgar (ciuman, buka aurat, dll);60;1_tahun;sopan_santun
+SSTN02;Sopan Santun;Berkata kasar, menghina, mengejek, atau memaki warga sekolah atau orang lain secara langsung atau melalui media;30;1_tahun;sopan_santun
+SSTN03;Sopan Santun;Berpacaran di lingkungan sekolah maupun di luar sekolah disertai tindakan tidak pantas (berpelukan/berciuman/menunjukkan kemesraan fisik lainnya);40;1_tahun;sopan_santun
+SSTN04;Sopan Santun;Melakukan perbuatan asusila atau perilaku menyimpang seksual;100;1_tahun;sopan_santun
+HSOS01;Hubungan Sosial;Menghasut/memfitnah/adu domba antar peserta didik;30;1_tahun;kerjasama
+HSOS02;Hubungan Sosial;Menghasut orang lain untuk melawan sekolah;30;1_tahun;kerjasama
+HSOS03;Hubungan Sosial;Terlibat dalam perjudian;40;1_tahun;kerjasama
+HSOS04;Hubungan Sosial;Tawuran/berkelahi dengan pihak baik dari dalam maupun luar sekolah;60;1_tahun;kerjasama
+HSOS05;Hubungan Sosial;Menjadi provokator perkelahian;40;1_tahun;kerjasama
+HSOS06;Hubungan Sosial;Mempermainkan atau mengancam atau mengintimidasi warga sekolah;40;1_tahun;kerjasama
+HSOS07;Hubungan Sosial;Melakukan tindakan yang berpotensi membahayakan teman ke dalam situasi berbahaya/tindakan sembarangan yang dapat menimbulkan cedera/trauma;40;1_tahun;kerjasama
+JJUR02;Kejujuran;Membuat surat izin palsu atau manipulasi data;30;1_tahun;kejujuran
+JJUR03;Kejujuran;Memberi atau menerima contekan dan/menyontek;30;1_tahun;kejujuran
+JJUR04;Kejujuran;Mencuri barang milik sekolah/guru/karyawan/teman;50;1_tahun;kejujuran
+JJUR05;Kejujuran;Menyebarkan hoaks/informasi palsu;30;1_tahun;kejujuran
+JJUR06;Kejujuran;Meretas sistem sekolah;50;1_tahun;kejujuran
+JJUR07;Kejujuran;Menyebarkan konten yang merusak nama baik sekolah atau warga sekolah;50;1_tahun;kejujuran
